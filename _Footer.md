@@ -1,0 +1,1 @@
+[java doc](file:///C:/Users/idsha/eclipse-workspace/OPP_ex0-1/doc/index.html)
