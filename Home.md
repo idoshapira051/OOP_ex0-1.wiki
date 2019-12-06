@@ -48,6 +48,8 @@ structure from top to bottum and left to right.
 represents- could be a complex function or a polynom. monom is not an option since every monom is a polynom.
 cf is not affected by this action.
 
+*cf.copy- deep copy. returns a pointer to a logically similar complex function as cf.
+
 * cf.equals(obj)- in case obj is a function, cf is logically compered to
 obj (suppose to return true if equal for every value in the X axis,
 false otherwise).
@@ -58,3 +60,11 @@ the range (-2,2).
 our method allows 2 unequal values to cover cases of holes in one function which is being compared to an equal but continues function, for example (x) and (x^2/x) are equal in our method.
 This compare can of course fail since we don't check every value.
 Statistically it has high odds to succeed but not 100% of the time.
+
+**constructures**
+we have some constuctures which gets different parameters and creat complex function accordingly.
+* string , function1, function2- the string represents the operation, if not spelled right throws exception. function1's copy becomes the left and function2's copy becomes the right.
+
+* operation, function1, function2- operation becomes the main operation between left and right. function1's copy becomes the left and function2's copy becomes the right.
+ 
+* function- function's copy becomes the left, right gets null, and the operation becomes none. 
