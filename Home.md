@@ -1,4 +1,4 @@
-**Complex function**
+# Complex function
 
 Our class represents an object called complex function which defined as follows:
 
@@ -28,7 +28,7 @@ Op- type operation -Enum that could be one of the following only-
 
 
 
-**Methods that can be applied on complex function:**
+## Methods that can be applied on complex function:
 
 cf is a complex function object, f is a function, x is a double, s is a String
 and obj is an object in this example:
@@ -61,7 +61,7 @@ our method allows 2 unequal values to cover cases of holes in one function which
 This compare can of course fail since we don't check every value.
 Statistically it has high odds to succeed but not 100% of the time.
 
-**constructures**
+## constructures
 
 we have some constuctures which gets different parameters and creat complex function accordingly.
 * string , function1, function2- the string represents the operation, if not spelled right throws exception. function1's copy becomes the left and function2's copy becomes the right.
@@ -69,9 +69,3 @@ we have some constuctures which gets different parameters and creat complex func
 * operation, function1, function2- operation becomes the main operation between left and right. function1's copy becomes the left and function2's copy becomes the right.
  
 * function- function's copy becomes the left, right gets null, and the operation becomes none. 
-
-# wfhj
-
-## jgfjh
-
-### hgjh
