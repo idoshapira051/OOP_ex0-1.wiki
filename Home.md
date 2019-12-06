@@ -62,6 +62,7 @@ This compare can of course fail since we don't check every value.
 Statistically it has high odds to succeed but not 100% of the time.
 
 **constructures**
+
 we have some constuctures which gets different parameters and creat complex function accordingly.
 * string , function1, function2- the string represents the operation, if not spelled right throws exception. function1's copy becomes the left and function2's copy becomes the right.
 
