@@ -28,7 +28,7 @@ Op- type operation -Enum that could be one of the followings only-
 
 
 
-** Methods that can be applied on complex function: **
+**Methods that can be applied on complex function:**
 
 cf is a complex function object, f is a function, x is a double, s is a String
 and obj is an object in this example:
@@ -45,16 +45,14 @@ function created.
 structure from top to bottum and left to right.
 
 * cf.initFromString(s)-returns a pointer to the function the string
-represents- could be a complex function or a polynom since every monom is a polynom.
+represents- could be a complex function or a polynom. monom is not an option since every monom is a polynom.
 cf is not affected by this action.
 
 * cf.equals(obj)- in case obj is a function, cf is logically compered to
 obj (suppose to return true if equal for every value in the X axis,
 false otherwise).
-
 this method is very tricky since we cannot check every value in the
 scale.
-
 in our program we decided to check 10 random ranges in addition to
 the range (-2,2).
 our method allows 2 unequal values to cover cases of holes in one function which is being compared to an equal but continues function, for example (x) and (x^2/x) are equal in our method.
