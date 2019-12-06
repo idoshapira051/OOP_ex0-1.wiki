@@ -8,23 +8,23 @@ Right field- type function which means it could be a Polynom, a Monom or a compl
 
 Op- type operation -Enum that could be one of the followings only- 
 
-*Plus- addition
+* Plus- addition
 
 * Times- multiplication
 
-*Divid- division
+* Divid- division
 
-*Max- gets the maximum between left side value and right side value
+* Max- gets the maximum between left side value and right side value
 
-*Min- gets the minimum between left side value and right side value
+* Min- gets the minimum between left side value and right side value
 
-*Comp- Function composition 
+* Comp- Function composition 
 
-*None- gets the left side value only
+* None- gets the left side value only
 
-*Error- technically is a valid operation but cannot but applied on a complex function -throws exception.
-* 
-a complex function for example looks like 
+* Error- technically is a valid operation but cannot but applied on a complex function -throws exception.
+
+ 
 
 
 
