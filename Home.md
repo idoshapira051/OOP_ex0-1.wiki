@@ -69,3 +69,9 @@ we have some constuctures which gets different parameters and creat complex func
 * operation, function1, function2- operation becomes the main operation between left and right. function1's copy becomes the left and function2's copy becomes the right.
  
 * function- function's copy becomes the left, right gets null, and the operation becomes none. 
+
+# wfhj
+
+## jgfjh
+
+### hgjh
