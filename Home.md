@@ -23,12 +23,3 @@ Op- type operation -Enum that could be one of the followings only-
 * None- gets the left side value only
 
 * Error- technically is a valid operation but cannot but applied on a complex function -throws exception.
-
- 
-
-
-
-
-
-
-
