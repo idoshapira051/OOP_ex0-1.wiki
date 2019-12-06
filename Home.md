@@ -6,7 +6,7 @@ Left field- type function which means it could be a Polynom, a Monom or a comple
 
 Right field- type function which means it could be a Polynom, a Monom or a complex function as well.
 
-Op- type operation -Enum that could be one of the followings only- 
+Op- type operation -Enum that could be one of the following only- 
 
 * Plus- addition
 
