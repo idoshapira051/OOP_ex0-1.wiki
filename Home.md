@@ -48,7 +48,7 @@ structure from top to bottum and left to right.
 represents- could be a complex function or a polynom. monom is not an option since every monom is a polynom.
 cf is not affected by this action.
 
-*cf.copy- deep copy. returns a pointer to a logically similar complex function as cf.
+* cf.copy- deep copy. returns a pointer to a logically similar complex function as cf.
 
 * cf.equals(obj)- in case obj is a function, cf is logically compered to
 obj (suppose to return true if equal for every value in the X axis,
