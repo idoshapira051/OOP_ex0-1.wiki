@@ -24,6 +24,7 @@ Op- type operation -Enum that could be one of the following only-
 
 * Error- technically is a valid operation but cannot but applied on a complex function -throws exception.
 
+![complexFunctionImage](https://user-images.githubusercontent.com/46196656/70657973-a8f31900-1c65-11ea-8a2d-9e5b56c6ac76.png)
 
 
 
@@ -86,3 +87,5 @@ the collection we chose to use is java’s array list.
 * paint (Auxiliary method) - this method gets a function and draws it to a GUI window according the parameters the method got. 
 
 * drawFunctions- there are two drawFunctions methods that have the same goal, which is to draw each function in the collection. Each method has a different way to get the parameters for the GUI window such as height, width, rx (X axis range) ,ry (Y axis range) and resolution. The first gets real parameters and draws accordingly. And the second gets the parameters from a json file calles "GUI_params.json".
+
+![GUI_example](https://user-images.githubusercontent.com/46196656/70657924-85c86980-1c65-11ea-9401-a42595548801.png)
