@@ -42,7 +42,7 @@ is the operation specified. cf now points this new Complex
 function created.
 
 * cf.toString – returns a string represents the complex function
-structure from top to bottum and left to right.
+structure from top to bottom and left to right.
 
 * cf.initFromString(s)-returns a pointer to the function the string
 represents- could be a complex function or a polynom. monom is not an option since every monom is a polynom.
