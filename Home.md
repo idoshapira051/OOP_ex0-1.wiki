@@ -89,3 +89,13 @@ the collection we chose to use is java’s array list.
 * drawFunctions- there are two drawFunctions methods that have the same goal, which is to draw each function in the collection. Each method has a different way to get the parameters for the GUI window such as height, width, rx (X axis range) ,ry (Y axis range) and resolution. The first gets real parameters and draws accordingly. And the second gets the parameters from a json file calles "GUI_params.json".
 
 ![GUI_example](https://user-images.githubusercontent.com/46196656/70657924-85c86980-1c65-11ea-9401-a42595548801.png)
+
+output:
+0) java.awt.Color[r=38,g=154,b=229]   f(x)=plus(-X^4+2.4X^2+3.1,0.1X^5-1.2999999999999998X+5.0)
+1) java.awt.Color[r=191,g=119,b=244]   f(x)=plus(div(X+1.0,mul(mul(X+3.0,X-2.0),X-4.0)),2.0)
+2) java.awt.Color[r=83,g=36,b=214]   f(x)=div(plus(-X^4+2.4X^2+3.1,0.1X^5-1.2999999999999998X+5.0),-X^4+2.4X^2+3.1)
+3) java.awt.Color[r=251,g=154,b=143]   f(x)=-X^4+2.4X^2+3.1
+4) java.awt.Color[r=239,g=85,b=112]   f(x)=0.1X^5-1.2999999999999998X+5.0
+5) java.awt.Color[r=123,g=11,b=97]   f(x)=max(max(max(max(plus(-X^4+2.4X^2+3.1,0.1X^5-1.2999999999999998X+5.0),plus(div(X+1.0,mul(mul(X+3.0,X-2.0),X-4.0)),2.0)),div(plus(-X^4+2.4X^2+3.1,0.1X^5-1.2999999999999998X+5.0),-X^4+2.4X^2+3.1)),-X^4+2.4X^2+3.1),0.1X^5-1.2999999999999998X+5.0)
+6) java.awt.Color[r=105,g=2,b=85]   f(x)=min(min(min(min(plus(-X^4+2.4X^2+3.1,0.1X^5-1.2999999999999998X+5.0),plus(div(X+1.0,mul(mul(X+3.0,X-2.0),X-4.0)),2.0)),div(plus(-X^4+2.4X^2+3.1,0.1X^5-1.2999999999999998X+5.0),-X^4+2.4X^2+3.1)),-X^4+2.4X^2+3.1),0.1X^5-1.2999999999999998X+5.0)
+
