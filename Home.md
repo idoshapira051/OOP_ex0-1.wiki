@@ -1,4 +1,4 @@
-# Complex function
+# Complex function class
 
 Our class represents an object called complex function which defined as follows:
 
