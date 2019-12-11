@@ -55,7 +55,7 @@ obj (suppose to return true if equal for every value in the X axis,
 false otherwise).
 this method is very tricky since we cannot check every value in the
 scale.
-in our program we decided to check 10 random ranges in addition to
+in our program we decided to check 1000 random values in addition to
 the range (-2,2).
 our method allows 2 unequal values to cover cases of holes in one function which is being compared to an equal but continues function, for example (x) and (x^2/x) are equal in our method.
 This compare can of course fail since we don't check every value.
@@ -69,3 +69,20 @@ we have some constuctures which gets different parameters and creat complex func
 * operation, function1, function2- operation becomes the main operation between left and right. function1's copy becomes the left and function2's copy becomes the right.
  
 * function- function's copy becomes the left, right gets null, and the operation becomes none. 
+
+# Functions GUI class
+
+Function GUI is an object that has one field which is an array list of functions. 
+
+Function GUI implements 'functions' class which extends collection.
+the collection we chose to use is java’s array list.
+
+### Main methods in function GUI 
+
+* initFromFile- this method gets a file path that containes number of functions and addes those functions to the array list.
+
+* saveToFile- gets a name for the file we want to create and prints to the file all of the functions in our list. One function in every line.
+
+* paint (Auxiliary method) - this method gets a function and draws it to a GUI window according the parameters the method got. 
+
+* drawFunctions- there are three drawFunctions methods that have the  same goal, which is to draw each function in the collection. Each method has a different way to get the parameters for the GUI window such as height, width, rx (X axis range) ,ry (Y axis range) and resolution. the first doesn't get any parameter and draws the window according to default parameters. The second gets real parameters and draws accordingly. And the third gets the parameters from a json file.
